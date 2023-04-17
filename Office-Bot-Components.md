@@ -21,6 +21,6 @@ Table 1 Information Collected by various sources
 |16|Resistors||The resistor absorbs the electrical energy in the process where it acts as a hindrance to the flow of electricity|https://instrumentationtools.com/resistors-principle-applications/|
 |17|Capacitors||stores electrical energy in an electric field by virtue of accumulating electric charges on two close surfaces insulated from each other|https://en.wikipedia.org/|
 |18||Wiring and connectors|to interconnect the various electronic components|https://nevonprojects.com/design-fabrication-of-automated-punching-machine/|
-|19|||||
-|20|||||
+|19||Chain and sproket|they transfer motion and force from one shaft to another and the teeth on the sprocket prevent the chain from slipping |https://www.collinsdictionary.com/dictionary/english/chain-and-sprocket-drive|
+|20||Die punches |tool that bend and cut;it consists of a press called punch and clamp called die,when punch is pressed onto clamp,the material in between is pushed into pocket,causing it to break into pieces.|https://mellowpine.com/blog/die-punches/|
 
